@@ -20,8 +20,9 @@ Full design docs (Chinese) live in the parent folder `English app/`.
 This repository is built in phases. GitHub Actions compiles a debug APK on every push
 (download it from the **Actions** tab → latest run → Artifacts → `EnglishApp-debug-apk`).
 
-- [x] **Phase 1 (current):** App shell (4 tabs), offline rule-based Polish engine + unit tests, Speak screen (typed input).
-- [ ] **Phase 2:** Microphone + on-device speech recognition (Vosk), CMUdict target phonemes, word-by-word display.
+- [x] **Phase 1:** App shell (4 tabs), offline rule-based Polish engine + unit tests.
+- [x] **Phase 2 (current):** Voice-first home. Tap the mic, speak English → offline on-device recognition → Polish + a preliminary "clarity" score.
+- [ ] **Phase 2.5:** CMUdict target phonemes + word-by-word coloring.
 - [ ] **Phase 3:** Neural pronunciation scoring (wav2vec2 phoneme model + GOP), "you said X instead of Y" diagnosis.
 - [ ] **Phase 4:** Offline grammar engine (LanguageTool), local database, long-term summaries.
 - [ ] **Phase 5:** Adaptive 10-minute daily plan (spaced repetition), content library.
